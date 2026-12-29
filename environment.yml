@@ -1,0 +1,23 @@
+name: transfer-learning
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+platforms:
+  - osx-arm64
+
+dependencies:
+  - python=3.11
+  - pip
+
+  # Core scientific stack (conda-forge builds are arm64-native)
+  - numpy>=1.26,<2.0
+  - pandas>=2.1,<2.3
+  - scipy>=1.11,<1.14
+  - scikit-learn>=1.4,<1.6
+  - openpyxl>=3.1
+
+  # PyTorch: install via pip for the official arm64 MPS build
+  - pip:
+      - torch>=2.2,<2.5

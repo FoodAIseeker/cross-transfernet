@@ -1,0 +1,4 @@
+record_id,food_category,food_name,temperature,ph,aw,y_start,t
+demo_1,Dairy,milk,7.0,6.5,0.990,2.0,0
+demo_1,Dairy,milk,7.0,6.5,0.990,2.0,24
+demo_1,Dairy,milk,7.0,6.5,0.990,2.0,48

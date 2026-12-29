@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository, and the accompanying article once its full citation is available."
+type: software
+title: "Food Microbial TransferNet (MicroTransNet)"
+authors:
+  - family-names: "Zhou"
+    given-names: "Ziwen"
+    email: "zhouziwen18@gmail.com"
+  - family-names: "An"
+    given-names: "Haoxin"
+  - family-names: "Garre"
+    given-names: "Alberto"
+  - family-names: "Liu"
+    given-names: "Yangtai"
+  - family-names: "Li"
+    given-names: "Zhuosi"
+  - family-names: "Dong"
+    given-names: "Qingli"
+    email: "qdong@usst.edu.cn"
+repository-code: "https://github.com/FoodAIseeker/cross-transfernet"
+license: MIT
+abstract: >
+  Food Microbial TransferNet (MicroTransNet) is a physiology-guided semi-supervised
+  transfer-learning framework for predicting bacterial population dynamics in food
+  matrices from ComBase records.
+  Step 1 transfers culture-medium knowledge to Listeria monocytogenes food
+  matrices under a 20% label budget; Step 2 routes each additional bacterial
+  taxon to a regime-specific transfer configuration based on labeled-data
+  availability and teacher-ensemble reliability. This repository contains the
+  network, the two-step training pipelines, the adaptive transfer policy and
+  the recorded routing signals.
+keywords:
+  - predictive microbiology
+  - transfer learning
+  - semi-supervised learning
+  - ComBase
+  - food safety
+preferred-citation:
+  type: unpublished
+  title: "MicroTransNet enables explainable few-shot transfer of microbial dynamics from culture media to foods"
+  authors:
+    - family-names: "Zhou"
+      given-names: "Ziwen"
+    - family-names: "An"
+      given-names: "Haoxin"
+    - family-names: "Garre"
+      given-names: "Alberto"
+    - family-names: "Liu"
+      given-names: "Yangtai"
+    - family-names: "Li"
+      given-names: "Zhuosi"
+    - family-names: "Dong"
+      given-names: "Qingli"
+  year: 2026

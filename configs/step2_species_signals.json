@@ -1,0 +1,32 @@
+{
+  "_provenance": {
+    "description": "Archived routing signals read before each final target fit. The released driver uses these signals to select a configuration. Historical comparisons on held-out food partitions informed the policy thresholds.",
+    "n_labeled_points": "Number of real labeled non-test food points available for the target species.",
+    "teacher_quality": "Step-1 teacher-ensemble calibration quality on the target pseudo-label pool (teacher_compatibility.ensemble_quality).",
+    "source_run": "seed 42 teacher-quality screening pass; values are archived per species and consumed by run_step2.py",
+    "thresholds": {
+      "label_abundant": "n_labeled_points >= 700",
+      "label_moderate": "400 <= n_labeled_points < 700",
+      "teacher_strong": "teacher_quality >= 0.30",
+      "teacher_useful": "teacher_quality >= 0.20"
+    }
+  },
+  "species": {
+    "aeromonas_hydrophila": {"organism": "Aeromonas hydrophila", "n_labeled_points": 453, "teacher_quality": 0.1642},
+    "bacillus_cereus": {"organism": "Bacillus cereus", "n_labeled_points": 136, "teacher_quality": 0.1040},
+    "bacillus_licheniformis": {"organism": "Bacillus licheniformis", "n_labeled_points": 60, "teacher_quality": 0.1080},
+    "bacillus_subtilis": {"organism": "Bacillus subtilis", "n_labeled_points": 163, "teacher_quality": 0.0090},
+    "brochothrix_thermosphacta": {"organism": "Brochothrix thermosphacta", "n_labeled_points": 946, "teacher_quality": 0.3693},
+    "campylobacteraceae": {"organism": "Campylobacteraceae (c.jejuni and relatives)", "n_labeled_points": 27, "teacher_quality": 0.0592},
+    "clostridium_botulinum_non_prot": {"organism": "Clostridium botulinum (non-prot.)", "n_labeled_points": 324, "teacher_quality": 0.0},
+    "clostridium_perfringens": {"organism": "Clostridium perfringens", "n_labeled_points": 709, "teacher_quality": 0.0},
+    "enterobacteriaceae": {"organism": "Enterobacteriaceae", "n_labeled_points": 750, "teacher_quality": 0.4637},
+    "escherichia_coli": {"organism": "Escherichia coli", "n_labeled_points": 912, "teacher_quality": 0.1851},
+    "lactic_acid_bacteria": {"organism": "Lactic acid bacteria", "n_labeled_points": 1770, "teacher_quality": 0.3647},
+    "pseudomonads": {"organism": "Pseudomonads", "n_labeled_points": 553, "teacher_quality": 0.5228},
+    "salmonella_spp": {"organism": "Salmonella spp", "n_labeled_points": 2303, "teacher_quality": 0.0268},
+    "shigellae_s_flexneri_and_relatives": {"organism": "Shigellae (s.flexneri and relatives)", "n_labeled_points": 213, "teacher_quality": 0.4308},
+    "staphylococcus_aureus": {"organism": "Staphylococcus aureus", "n_labeled_points": 355, "teacher_quality": 0.4881},
+    "yersinia_enterocolitica": {"organism": "Yersinia enterocolitica", "n_labeled_points": 660, "teacher_quality": 0.1410}
+  }
+}
